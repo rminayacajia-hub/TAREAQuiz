@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Quiz Simple"
+            android:textAlignment="center" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <Space
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp" />
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lblPregunta_1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Pregunta 1" />
+
+                    <RadioGroup
+                        android:id="@+id/rg_pregunta1"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <RadioButton
+                            android:id="@+id/rb_p1_opcion_corecta"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Correcta" />
+
+                        <RadioButton
+                            android:id="@+id/rb_p1_opcion_incorecta1"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Incorrecta 1" />
+
+
+                        <RadioButton
+                            android:id="@+id/rb_p1_opcion_incorecta2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Incorrecta 2" />
+
+                        <RadioButton
+                            android:id="@+id/rb_p1_opcion_incorecta3"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Incorrecta 3" />
+                    </RadioGroup>
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="26dp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lblPregunta_2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Pregunta 2" />
+
+                    <RadioGroup
+                        android:id="@+id/rg_pregunta2"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <RadioButton
+                            android:id="@+id/rb_p2_opcion_incorecta1"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Incorrecta 1" />
+
+                        <RadioButton
+                            android:id="@+id/rb_p2_opcion_corecta"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Correcta" />
+
+
+                        <RadioButton
+                            android:id="@+id/rb_p2_opcion_incorecta2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Incorrecta 2" />
+
+                        <RadioButton
+                            android:id="@+id/rb_p2_opcion_incorecta3"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Incorrecta 3" />
+                    </RadioGroup>
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="26dp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lblPregunta_3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Pregunta 3" />
+
+                    <RadioGroup
+                        android:id="@+id/rg_pregunta3"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <RadioButton
+                            android:id="@+id/rb_p3_opcion_incorecta1"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Incorrecta 1" />
+
+                        <RadioButton
+                            android:id="@+id/rb_p3_opcion_incorecta2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Incorrecta 2" />
+
+                        <RadioButton
+                            android:id="@+id/rb_p3_opcion_corecta"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Correcta" />
+
+                        <RadioButton
+                            android:id="@+id/rb_p3_opcion_incorecta3"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Incorrecta 3" />
+                    </RadioGroup>
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="26dp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lblPregunta_4"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Pregunta 4" />
+
+                    <RadioGroup
+                        android:id="@+id/rg_pregunta4"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <RadioButton
+                            android:id="@+id/rb_p4_opcion_incorecta1"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Incorrecta 1" />
+
+                        <RadioButton
+                            android:id="@+id/rb_p4_opcion_corecta"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Correcta" />
+
+                        <RadioButton
+                            android:id="@+id/rb_p4_opcion_incorecta2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Incorrecta 2" />
+
+                        <RadioButton
+                            android:id="@+id/rb_p4_opcion_incorecta3"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Incorrecta 3" />
+                    </RadioGroup>
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="26dp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/lblPregunta_5"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Pregunta 5" />
+
+                    <RadioGroup
+                        android:id="@+id/rg_pregunta5"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <RadioButton
+                            android:id="@+id/rb_p5_opcion_incorecta1"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Incorrecta 1" />
+
+                        <RadioButton
+                            android:id="@+id/rb_p5_opcion_incorecta2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Incorrecta 2" />
+
+                        <RadioButton
+                            android:id="@+id/rb_p5_opcion_incorecta3"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Incorrecta 3" />
+
+                        <RadioButton
+                            android:id="@+id/rb_p5_opcion_corecta"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Opción Correcta" />
+                    </RadioGroup>
+
+                    <Space
+                        android:layout_width="match_parent"
+                        android:layout_height="26dp" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btn_confirmar"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Confirmar" />
+            </LinearLayout>
+
+        </ScrollView>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
